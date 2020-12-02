@@ -57,50 +57,23 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 *The student must complete the following black box tests.  The actual product and id can be changed*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added | Added new product 101: GTA V [Stock Level: 0] | |
-| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added | Added new product 102: NBA 2K21 [Stock Level: 0] | |
-| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added | Added new product 103: Madden NFL 21 [Stock Level: 0] | |
-| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added | Added new product 104: Watch Dogs Legion [Stock Level: 0] | |
-| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added | Added new product 105: FIFA 21 [Stock Level: 0]
- | |
-| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message | ------------------------------------
-Error: Product ID 105 already in use
-------------------------------------  |  |
-| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | -----------------------------------
-Error: Product name cannot be blank
------------------------------------ | |
-| 08 | Remove Product | id = 113| Product removed | Removed an existing product 105: FIFA 21 [Stock Level: 0] | |
-| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | --------------------------------
-Error: Product ID does not exist
--------------------------------- | |
-| 10 | Print All Products | Print Chosen | 4 products listed | ====================
- Mauro's Stock List
-====================
-
-101: GTA V [Stock Level: 0]
-102: NBA 2K21 [Stock Level: 0]
-103: Madden NFL 21 [Stock Level: 0]
-104: Watch Dogs Legion [Stock Level: 0] | |
+| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added | Added new product | |
+| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added | Added new product | |
+| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added | Added new product | |
+| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added | Added new product  | |
+| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added | Added new product | |
+| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message | Error Message|  |
+| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | Error Message| |
+| 08 | Remove Product | id = 113| Product removed | Removed an existing product | |
+| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | Error Message | |
+| 10 | Print All Products | Print Chosen | 4 products listed | 4 Products listed| |
 | 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 | Delivered 8 item/s of product 104: Watch Dogs Legion | |
-| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message | ----------------------------------------------
-Error: Cannot deliver 0 or negative quantities
----------------------------------------------- | |
-| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 | Sold 2 item/s of product 104: Watch Dogs Legion
-104: Watch Dogs Legion [Stock Level: 8]
-104: Watch Dogs Legion [Stock Level: 6]
- | |   
-| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 | ------------------------------------------------------
-Error: Cannot sell amount bigger than product quantity
------------------------------------------------------- | Should've set the product quantity to 0|   
-| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message | ---------------------------------------
-Error: Cannot sell 0 or negative amount
---------------------------------------- | |   
-| 16 | Search Product | name = "Samsung" | 1 Product Listed | 102: NBA 2K21 [Stock Level: 0] | |
-| 17 | Low Stock | amount = 2 | 3 Products Listed | The following products are low on stock:
-
-101: GTA V [Stock Level: 0]
-102: NBA 2K21 [Stock Level: 0]
-103: Madden NFL 21 [Stock Level: 0] | |
+| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message | Error Message | |
+| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 | quantity = 6 | |   
+| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 | Error Message | Should've set the product quantity to 0|   
+| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message | Error Message| |   
+| 16 | Search Product | name = "Samsung" | 1 Product Listed | 1 Product Listed | |
+| 17 | Low Stock | amount = 2 | 3 Products Listed | 3 Products Listed | |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
